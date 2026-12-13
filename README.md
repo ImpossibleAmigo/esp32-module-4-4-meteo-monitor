@@ -43,4 +43,4 @@ pio device monitor
 
 ## Демонстрація роботи
 
-[Переглянути демонстраційне відео (MP4)](assets/demo.mp4)
+https://github.com/user-attachments/assets/0efeba5e-8c7b-4760-b855-fbc4a685a8c4
